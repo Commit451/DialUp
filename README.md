@@ -1,12 +1,19 @@
 # DialUp
+
 Listen for Android internet connectivity changes with RxJava
 
-[![Build Status](https://travis-ci.org/Commit451/DialUp.svg?branch=master)](https://travis-ci.org/Commit451/DialUp) [![](https://jitpack.io/v/Commit451/DialUp.svg)](https://jitpack.io/#Commit451/DialUp)
+[![Build](https://github.com/Commit451/DialUp/actions/workflows/ci.yml/badge.svg)](https://github.com/Commit451/DialUp/actions/workflows/ci.yml)
+[![Maven Central](https://img.shields.io/maven-central/v/com.commit451/dialup.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/com.commit451/dialup)
 
-## Dependency 
-In order to include DialUp as a dependency, you will need to also include [BroadcastReceiverObservable](https://github.com/Commit451/BroadcastReceiverObservable):
+## Dependency
 
-[![](https://jitpack.io/v/Commit451/BroadcastReceiverObservable.svg)](https://jitpack.io/#Commit451/BroadcastReceiverObservable)
+Add `mavenCentral()` to your dependency repositories, then use the latest published version:
+
+```kotlin
+dependencies {
+    implementation("com.commit451:dialup:3.0.1")
+}
+```
 
 ## Usage
 To start listening for connectivity change events:
